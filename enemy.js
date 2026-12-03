@@ -80,7 +80,7 @@ function resetEnemies() {
 
   // 空中敵
   enemies.push(createEnemy(450, 60, "flyer", 100));
-  enemies.push(createEnemy(50, 70, "flyer", 40));
+  enemies.push(createEnemy(200, 70, "flyer", 40));
     spawnTimer = 0;
   nextSpawn = 2;
 }
